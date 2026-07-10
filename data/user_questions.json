@@ -1,0 +1,122 @@
+[
+  {
+    "id": "uq-01",
+    "category": "address_lookup",
+    "question": "What's proposed at 240 Fairmount Ave?",
+    "notes": "Z2026-0025 \u2014 6-story mixed-use, d variances (zoning_board)"
+  },
+  {
+    "id": "uq-02",
+    "category": "address_lookup",
+    "question": "What's being built at 12 Harmon St?",
+    "notes": "Z2025-0023 \u2014 5-story, 14 units (zoning_board)"
+  },
+  {
+    "id": "uq-03",
+    "category": "address_lookup",
+    "question": "Are there any projects on Communipaw Ave in 2026?",
+    "notes": "P2025-0032 at 662 Communipaw among others"
+  },
+  {
+    "id": "uq-04",
+    "category": "address_lookup",
+    "question": "What's happening at 100 Water St?",
+    "notes": "planning_board agenda item"
+  },
+  {
+    "id": "uq-05",
+    "category": "address_lookup",
+    "question": "What's proposed at 200 Chapel Avenue?",
+    "notes": "P2024-0182 \u2014 Pulte Homes site plan"
+  },
+  {
+    "id": "uq-06",
+    "category": "case_lookup",
+    "question": "What is case P2024-0182 about?",
+    "notes": "Preliminary/Final Major Site Plan, Pulte Homes"
+  },
+  {
+    "id": "uq-07",
+    "category": "case_lookup",
+    "question": "What is Z2026-0025?",
+    "notes": "240 Fairmount Ave variance case"
+  },
+  {
+    "id": "uq-08",
+    "category": "disposition_status",
+    "question": "Was P2025-0032 at 662 Communipaw Ave adjourned, and to which meeting?",
+    "notes": "Adjourned to July 14, 2026 Planning Board"
+  },
+  {
+    "id": "uq-09",
+    "category": "disposition_status",
+    "question": "What is the Zoning Board considering at 201 Newark Avenue?",
+    "notes": "Z2025-0094 \u2014 amendment to eliminate outdoor seating"
+  },
+  {
+    "id": "uq-10",
+    "category": "project_details",
+    "question": "How many housing units are proposed at 12 Harmon St?",
+    "notes": "14 units per Z2025-0023 description"
+  },
+  {
+    "id": "uq-11",
+    "category": "project_details",
+    "question": "What variances is 240 Fairmount LLC requesting?",
+    "notes": "'d' variances, 65'-6\" height, NC-1 zone"
+  },
+  {
+    "id": "uq-12",
+    "category": "project_details",
+    "question": "Who is the applicant for the project at 200 Chapel Avenue?",
+    "notes": "Pulte Homes of NJ, Limited Partnership"
+  },
+  {
+    "id": "uq-13",
+    "category": "agenda_summary",
+    "question": "Summarize the April 14, 2026 Planning Board agenda.",
+    "notes": "Multiple cases including P2024-0182"
+  },
+  {
+    "id": "uq-14",
+    "category": "agenda_summary",
+    "question": "What's on the July 14, 2026 Planning Board agenda?",
+    "notes": "Includes carried-over P2025-0032"
+  },
+  {
+    "id": "uq-15",
+    "category": "agenda_summary",
+    "question": "What cases are on the January 2026 Historic Preservation Commission agenda?",
+    "notes": "HPC regular meeting 1-12-26"
+  },
+  {
+    "id": "uq-16",
+    "category": "meeting_logistics",
+    "question": "Where does the Historic Preservation Commission meet?",
+    "notes": "Holloway Building, City Hall Annex, 4 Jackson Square"
+  },
+  {
+    "id": "uq-17",
+    "category": "board_jurisdiction",
+    "question": "Which board hears the 240 Fairmount Ave application \u2014 Planning or Zoning?",
+    "notes": "Zoning Board (variance case Z2026-0025)"
+  },
+  {
+    "id": "uq-18",
+    "category": "semantic_area",
+    "question": "What mixed-use developments are proposed in Ward C?",
+    "notes": "240 Fairmount is Ward C / NC-1"
+  },
+  {
+    "id": "uq-19",
+    "category": "semantic_area",
+    "question": "Are there any six-story buildings proposed in 2026 agendas?",
+    "notes": "240 Fairmount \u2014 65'-6\" / six-story"
+  },
+  {
+    "id": "uq-20",
+    "category": "historic_preservation",
+    "question": "Are there demolition reviews on any 2026 Zoning Board agendas?",
+    "notes": "ZRA-2025-01314 demolition regulations referenced"
+  }
+]
