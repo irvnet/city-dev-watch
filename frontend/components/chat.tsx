@@ -2,24 +2,15 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useStream } from "@langchain/react";
-import {
-  FileSearch,
-  FileText,
-  Hash,
-  Landmark,
-  Loader2,
-  Search,
-  Send,
-  User,
-  Wrench,
-} from "lucide-react";
+import { FileText, Hash, Landmark, Loader2, Send, User } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { Markdown } from "@/components/markdown";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { cn } from "@/lib/utils";
-import { extractCitations, getMessageText, toolLabel } from "@/lib/messages";
+import { extractCitations, getMessageText } from "@/lib/messages";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "/api";
 
@@ -39,13 +30,6 @@ const SUGGESTIONS = [
     prompt: "What's on the July 14 Planning Board agenda?",
   },
 ];
-
-function toolIcon(name?: string) {
-  if (name === "search_agendas") return <FileSearch className="size-3.5" />;
-  if (name === "retrieve_information") return <FileText className="size-3.5" />;
-  if (name?.startsWith("tavily")) return <Search className="size-3.5" />;
-  return <Wrench className="size-3.5" />;
-}
 
 export function Chat({ assistantId }: { assistantId: string }) {
   const stream = useStream({ apiUrl: API_URL, assistantId });
@@ -163,7 +147,10 @@ function EmptyState({ onPick }: { onPick: (prompt: string) => void }) {
 
 function MessageRow({ message }: { message: StreamMessage }) {
   const isHuman = message.type === "human";
-  const isTool = message.type === "tool";
+  // Raw tool results (retrieved agenda text) are internal — the answer and the
+  // bottom source chips carry the provenance, so we don't render tool messages.
+  if (message.type === "tool") return null;
+
   const text = getMessageText(message.content);
   // Only lift citation chips out of assistant answers, not the user's message.
   const { body, cases, sources } = isHuman
@@ -173,27 +160,7 @@ function MessageRow({ message }: { message: StreamMessage }) {
 
   // A tool-calling assistant message often has no text body — skip the
   // empty row so we don't render an orphan avatar with nothing beside it.
-  if (!isHuman && !isTool && !body && !hasCitations) return null;
-
-  if (isTool) {
-    return (
-      <div className="w-full pl-11">
-        <details className="group rounded-lg border bg-card/40 text-sm">
-          <summary className="flex cursor-pointer list-none items-center gap-2 px-3 py-2 text-xs text-muted-foreground transition-colors hover:bg-muted/50">
-            <span className="opacity-70">{toolIcon(message.name)}</span>
-            <span className="font-medium">{toolLabel(message.name)}</span>
-            <span className="text-muted-foreground/70">· retrieved text</span>
-            <span className="ml-auto transition-transform group-open:rotate-180">
-              ⌄
-            </span>
-          </summary>
-          <pre className="max-h-64 overflow-auto border-t bg-muted/30 px-3 py-3 font-mono text-xs leading-relaxed whitespace-pre-wrap text-muted-foreground">
-            {text}
-          </pre>
-        </details>
-      </div>
-    );
-  }
+  if (!isHuman && !body && !hasCitations) return null;
 
   return (
     <div
@@ -214,18 +181,16 @@ function MessageRow({ message }: { message: StreamMessage }) {
       </div>
 
       <div className={cn("flex max-w-[80%] flex-col gap-2", isHuman && "items-end")}>
-        {body && (
-          <div
-            className={cn(
-              "rounded-2xl px-4 py-2.5 text-sm leading-relaxed whitespace-pre-wrap shadow-sm",
-              isHuman
-                ? "rounded-tr-sm bg-primary text-primary-foreground"
-                : "rounded-tl-sm border bg-card text-card-foreground"
-            )}
-          >
-            {body}
-          </div>
-        )}
+        {body &&
+          (isHuman ? (
+            <div className="rounded-2xl rounded-tr-sm bg-primary px-4 py-2.5 text-sm leading-relaxed whitespace-pre-wrap text-primary-foreground shadow-sm">
+              {body}
+            </div>
+          ) : (
+            <div className="rounded-2xl rounded-tl-sm border bg-card px-4 py-3 shadow-sm">
+              <Markdown>{body}</Markdown>
+            </div>
+          ))}
 
         {hasCitations && (
           <div className="flex flex-wrap items-center gap-1.5 pl-1">
