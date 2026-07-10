@@ -2,41 +2,34 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useStream } from "@langchain/react";
-import {
-  Bot,
-  FileText,
-  Loader2,
-  Search,
-  Send,
-  User,
-  Wrench,
-} from "lucide-react";
+import { FileText, Hash, Landmark, Loader2, Send, User } from "lucide-react";
 
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { Markdown } from "@/components/markdown";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { cn } from "@/lib/utils";
-import { getMessageText, toolLabel } from "@/lib/messages";
+import { extractCitations, getMessageText } from "@/lib/messages";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "/api";
 
 type StreamMessage = ReturnType<typeof useStream>["messages"][number];
 
 const SUGGESTIONS = [
-  "What's proposed at 240 Fairmount Ave?",
-  "What is case Z2026-0025?",
-  "What's on the July 14 Planning Board agenda?",
+  {
+    label: "240 Fairmount Ave",
+    prompt: "What's proposed at 240 Fairmount Ave?",
+  },
+  {
+    label: "Case Z2026-0025",
+    prompt: "What is case Z2026-0025?",
+  },
+  {
+    label: "July 14 agenda",
+    prompt: "What's on the July 14 Planning Board agenda?",
+  },
 ];
-
-function toolIcon(name?: string) {
-  if (name === "search_agendas") return <FileText className="size-3" />;
-  if (name === "retrieve_information") return <FileText className="size-3" />;
-  if (name?.startsWith("tavily")) return <Search className="size-3" />;
-  return <Wrench className="size-3" />;
-}
 
 export function Chat({ assistantId }: { assistantId: string }) {
   const stream = useStream({ apiUrl: API_URL, assistantId });
@@ -62,34 +55,10 @@ export function Chat({ assistantId }: { assistantId: string }) {
   };
 
   return (
-    <div className="flex min-h-0 flex-1 flex-col">
+    <div className="flex min-h-0 flex-1 flex-col bg-gradient-to-b from-muted/30 to-background">
       <ScrollArea className="flex-1">
-        <div className="mx-auto flex w-full max-w-3xl flex-col gap-4 px-4 py-6">
-          {messages.length === 0 && (
-            <div className="mt-10 flex flex-col items-center gap-6 text-center">
-              <div className="flex size-14 items-center justify-center rounded-full bg-muted">
-                <Bot className="size-7 text-muted-foreground" />
-              </div>
-              <div className="space-y-1">
-                <h2 className="text-lg font-medium">Ask about JC development</h2>
-                <p className="text-sm text-muted-foreground">
-                  Search 2026 board agendas — Planning, Zoning, HPC.
-                </p>
-              </div>
-              <div className="flex flex-wrap justify-center gap-2">
-                {SUGGESTIONS.map((s) => (
-                  <Button
-                    key={s}
-                    variant="outline"
-                    size="sm"
-                    onClick={() => send(s)}
-                  >
-                    {s}
-                  </Button>
-                ))}
-              </div>
-            </div>
-          )}
+        <div className="mx-auto flex w-full max-w-3xl flex-col gap-5 px-4 py-6">
+          {messages.length === 0 && <EmptyState onPick={send} />}
 
           {messages.map((message, i) => (
             <MessageRow key={message.id ?? i} message={message} />
@@ -98,7 +67,7 @@ export function Chat({ assistantId }: { assistantId: string }) {
           {isLoading && <ThinkingRow />}
 
           {error != null && (
-            <Card className="border-destructive/40">
+            <Card className="border-destructive/40 bg-destructive/5">
               <CardContent className="text-sm text-destructive">
                 {error instanceof Error ? error.message : "Something went wrong."}
               </CardContent>
@@ -109,7 +78,7 @@ export function Chat({ assistantId }: { assistantId: string }) {
         </div>
       </ScrollArea>
 
-      <div className="border-t bg-background">
+      <div className="border-t bg-background/80 backdrop-blur">
         <form
           onSubmit={onSubmit}
           className="mx-auto flex w-full max-w-3xl items-center gap-2 px-4 py-3"
@@ -117,16 +86,17 @@ export function Chat({ assistantId }: { assistantId: string }) {
           <Input
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder="Message the agent..."
+            placeholder="Ask about a case, address, or board agenda…"
             disabled={isLoading}
-            className="h-10"
+            className="h-11 rounded-xl shadow-sm"
             autoFocus
           />
           <Button
             type="submit"
-            size="lg"
+            size="icon-lg"
             disabled={isLoading || input.trim().length === 0}
-            className="h-10"
+            className="size-11 rounded-xl"
+            aria-label="Send message"
           >
             {isLoading ? (
               <Loader2 className="size-4 animate-spin" />
@@ -135,6 +105,41 @@ export function Chat({ assistantId }: { assistantId: string }) {
             )}
           </Button>
         </form>
+        <p className="pb-2 text-center text-[11px] text-muted-foreground">
+          Answers are drawn from official 2026 board agendas. Verify against the
+          public record before acting.
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function EmptyState({ onPick }: { onPick: (prompt: string) => void }) {
+  return (
+    <div className="mt-8 flex flex-col items-center gap-6 text-center">
+      <div className="flex size-16 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-sm ring-1 ring-primary/20">
+        <Landmark className="size-8" />
+      </div>
+      <div className="space-y-1.5">
+        <h2 className="font-heading text-xl font-semibold tracking-tight">
+          Track Jersey City development
+        </h2>
+        <p className="mx-auto max-w-sm text-sm text-muted-foreground">
+          Ask about proposals, cases, and hearings across the Planning, Zoning,
+          and Historic Preservation boards — grounded in the 2026 agendas.
+        </p>
+      </div>
+      <div className="flex flex-wrap justify-center gap-2">
+        {SUGGESTIONS.map((s) => (
+          <button
+            key={s.prompt}
+            onClick={() => onPick(s.prompt)}
+            className="group flex items-center gap-2 rounded-full border bg-card px-3.5 py-1.5 text-sm text-foreground shadow-sm transition-colors hover:border-primary/40 hover:bg-accent"
+          >
+            <FileText className="size-3.5 text-primary transition-transform group-hover:scale-110" />
+            {s.label}
+          </button>
+        ))}
       </div>
     </div>
   );
@@ -142,33 +147,20 @@ export function Chat({ assistantId }: { assistantId: string }) {
 
 function MessageRow({ message }: { message: StreamMessage }) {
   const isHuman = message.type === "human";
-  const isTool = message.type === "tool";
-  const text = getMessageText(message.content);
-  const toolCalls =
-    message.type === "ai"
-      ? (message as unknown as {
-          tool_calls?: Array<{ name?: string; id?: string }>;
-        }).tool_calls ?? []
-      : [];
+  // Raw tool results (retrieved agenda text) are internal — the answer and the
+  // bottom source chips carry the provenance, so we don't render tool messages.
+  if (message.type === "tool") return null;
 
-  if (isTool) {
-    return (
-      <div className="mx-auto w-full max-w-3xl">
-        <details className="group rounded-lg border bg-muted/40 text-sm">
-          <summary className="flex cursor-pointer list-none items-center gap-2 px-3 py-2 text-muted-foreground">
-            {toolIcon(message.name)}
-            <span className="font-medium text-foreground">
-              {toolLabel(message.name)}
-            </span>
-            <span className="text-xs">tool result</span>
-          </summary>
-          <pre className="max-h-64 overflow-auto whitespace-pre-wrap px-3 pb-3 text-xs text-muted-foreground">
-            {text}
-          </pre>
-        </details>
-      </div>
-    );
-  }
+  const text = getMessageText(message.content);
+  // Only lift citation chips out of assistant answers, not the user's message.
+  const { body, cases, sources } = isHuman
+    ? { body: text, cases: [] as string[], sources: [] as string[] }
+    : extractCitations(text);
+  const hasCitations = cases.length > 0 || sources.length > 0;
+
+  // A tool-calling assistant message often has no text body — skip the
+  // empty row so we don't render an orphan avatar with nothing beside it.
+  if (!isHuman && !body && !hasCitations) return null;
 
   return (
     <div
@@ -177,38 +169,52 @@ function MessageRow({ message }: { message: StreamMessage }) {
         isHuman && "flex-row-reverse"
       )}
     >
-      <Avatar>
-        <AvatarFallback>
-          {isHuman ? (
-            <User className="size-4" />
-          ) : (
-            <Bot className="size-4" />
-          )}
-        </AvatarFallback>
-      </Avatar>
+      <div
+        className={cn(
+          "flex size-8 shrink-0 items-center justify-center rounded-full ring-1",
+          isHuman
+            ? "bg-secondary text-secondary-foreground ring-border"
+            : "bg-primary text-primary-foreground ring-primary/20"
+        )}
+      >
+        {isHuman ? <User className="size-4" /> : <Landmark className="size-4" />}
+      </div>
 
       <div className={cn("flex max-w-[80%] flex-col gap-2", isHuman && "items-end")}>
-        {toolCalls.length > 0 && (
-          <div className="flex flex-wrap gap-1.5">
-            {toolCalls.map((tc, idx) => (
-              <Badge key={tc.id ?? idx} variant="secondary">
-                {toolIcon(tc.name)}
-                {toolLabel(tc.name)}
-              </Badge>
-            ))}
-          </div>
-        )}
+        {body &&
+          (isHuman ? (
+            <div className="rounded-2xl rounded-tr-sm bg-primary px-4 py-2.5 text-sm leading-relaxed whitespace-pre-wrap text-primary-foreground shadow-sm">
+              {body}
+            </div>
+          ) : (
+            <div className="rounded-2xl rounded-tl-sm border bg-card px-4 py-3 shadow-sm">
+              <Markdown>{body}</Markdown>
+            </div>
+          ))}
 
-        {text && (
-          <div
-            className={cn(
-              "rounded-2xl px-4 py-2.5 text-sm whitespace-pre-wrap",
-              isHuman
-                ? "bg-primary text-primary-foreground"
-                : "bg-muted text-foreground"
-            )}
-          >
-            {text}
+        {hasCitations && (
+          <div className="flex flex-wrap items-center gap-1.5 pl-1">
+            <span className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+              Sources
+            </span>
+            {cases.map((c) => (
+              <span
+                key={`case-${c}`}
+                className="inline-flex items-center gap-1 rounded-md border border-primary/25 bg-primary/5 px-2 py-0.5 text-xs font-medium text-primary"
+              >
+                <Hash className="size-3" />
+                {c}
+              </span>
+            ))}
+            {sources.map((s) => (
+              <span
+                key={`src-${s}`}
+                className="inline-flex items-center gap-1 rounded-md border bg-muted/50 px-2 py-0.5 text-xs text-muted-foreground"
+              >
+                <FileText className="size-3" />
+                {s}
+              </span>
+            ))}
           </div>
         )}
       </div>
@@ -219,14 +225,16 @@ function MessageRow({ message }: { message: StreamMessage }) {
 function ThinkingRow() {
   return (
     <div className="flex w-full items-start gap-3">
-      <Avatar>
-        <AvatarFallback>
-          <Bot className="size-4" />
-        </AvatarFallback>
-      </Avatar>
-      <div className="flex items-center gap-2 rounded-2xl bg-muted px-4 py-3 text-sm text-muted-foreground">
-        <Loader2 className="size-4 animate-spin" />
-        Thinking...
+      <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground ring-1 ring-primary/20">
+        <Landmark className="size-4" />
+      </div>
+      <div className="flex items-center gap-2 rounded-2xl rounded-tl-sm border bg-card px-4 py-3 text-sm text-muted-foreground shadow-sm">
+        <span className="flex gap-1">
+          <span className="size-1.5 animate-bounce rounded-full bg-primary [animation-delay:-0.3s]" />
+          <span className="size-1.5 animate-bounce rounded-full bg-primary [animation-delay:-0.15s]" />
+          <span className="size-1.5 animate-bounce rounded-full bg-primary" />
+        </span>
+        Searching agendas…
       </div>
     </div>
   );
