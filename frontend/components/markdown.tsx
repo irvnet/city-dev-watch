@@ -14,18 +14,24 @@ export function Markdown({ children }: { children: string }) {
             <p className="mb-2 last:mb-0">{children}</p>
           ),
           ul: ({ children }) => (
-            <ul className="my-2 list-disc space-y-1 pl-5 marker:text-primary/60 last:mb-0">
-              {children}
-            </ul>
+            <ul className="my-2.5 space-y-2 last:mb-0">{children}</ul>
           ),
           ol: ({ children }) => (
             <ol className="my-2 list-decimal space-y-1 pl-5 marker:text-muted-foreground last:mb-0">
               {children}
             </ol>
           ),
-          li: ({ children }) => <li className="pl-1">{children}</li>,
+          // Records read as docket rows: a small gold tick, a mono field
+          // label, then the value in body type.
+          li: ({ children }) => (
+            <li className="relative pl-4 before:absolute before:top-[0.5rem] before:left-0 before:size-1.5 before:rounded-[1px] before:bg-gold/80">
+              {children}
+            </li>
+          ),
           strong: ({ children }) => (
-            <strong className="font-semibold text-foreground">{children}</strong>
+            <strong className="font-mono text-[0.72rem] font-semibold tracking-wide text-foreground uppercase">
+              {children}
+            </strong>
           ),
           a: ({ children, href }) => (
             <a
