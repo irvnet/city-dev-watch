@@ -1,24 +1,28 @@
 import type { Metadata } from "next";
-import { Public_Sans, Source_Serif_4, Geist_Mono } from "next/font/google";
+import { Space_Grotesk, IBM_Plex_Serif, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 
-// Public Sans is the U.S. Web Design System typeface — a deliberate civic cue.
-const publicSans = Public_Sans({
-  variable: "--font-public-sans",
+// Space Grotesk — the display/heading face: geometric, modern, a touch of
+// character. Paired with a serif body for editorial "public record" gravitas.
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
   subsets: ["latin"],
   display: "swap",
 });
 
-// Source Serif for headings — editorial, "public record" gravitas.
-const sourceSerif = Source_Serif_4({
-  variable: "--font-source-serif",
+// IBM Plex Serif — body copy, matching the Obsidian-reading warmth.
+const plexSerif = IBM_Plex_Serif({
+  variable: "--font-plex-serif",
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+// IBM Plex Mono — case numbers, labels, and data.
+const plexMono = IBM_Plex_Mono({
+  variable: "--font-plex-mono",
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
@@ -40,7 +44,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${publicSans.variable} ${sourceSerif.variable} ${geistMono.variable} h-full`}
+      className={`${spaceGrotesk.variable} ${plexSerif.variable} ${plexMono.variable} h-full`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
