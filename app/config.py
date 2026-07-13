@@ -4,12 +4,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "agendas"
 INVENTORY_PATH = ROOT / "data" / "inventory.json"
+CASES_PATH = ROOT / "data" / "cases.json"
 COLLECTION_NAME = "jc_agendas_2026"
 
 CHUNK_SIZE = 750
 CHUNK_OVERLAP = 0
 EMBEDDING_MODEL = "text-embedding-3-large"
 LLM_MODEL = "gpt-4o-mini"
+EXTRACT_MODEL = os.environ.get("EXTRACT_MODEL", "gpt-4o-mini")
 
 
 def load_env() -> None:
