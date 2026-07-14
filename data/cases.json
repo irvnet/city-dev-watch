@@ -491,7 +491,7 @@
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM OCTOBER 28, 2025 REGULAR MEETING WITH PRESERVATION OF NOTICE",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/31946a68-bddf-442b-80a5-86a68781a360?tab=attachments"
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/31946a68-bddf-442b-80a5-86a68781a360"
    },
    {
     "case_number": "P2025-0038",
@@ -616,7 +616,7 @@
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM OCTOBER 28, 2025 REGULAR MEETING WITH PRESERVATION OF NOTICE",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a1277a5e-0c36-4c4c-8faa-db6f71a04ea?tab=attachments"
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a1277a5e-0c36-4c4c-8faa-db6c71a04ea?tab=attachments"
    },
    {
     "case_number": "P2025-0216",
@@ -695,7 +695,8 @@
     "attorney": "James C. McCann",
     "proposal": "1-year Extension with \u2018c\u2019 variance",
     "relief_sought": [
-     "c variance"
+     "c variance",
+     "1-year Extension"
     ],
     "action": "carried",
     "action_detail": "CARRIED TO FEBRUARY 10, 2026, REGULAR MEETING WITH PRESERVATION OF NOTICE",
@@ -742,7 +743,7 @@
    },
    {
     "case_number": "P2024\u20130229",
-    "address": null,
+    "address": "Caven Point Redevelopment Plan",
     "block": null,
     "lot": null,
     "applicant": "Pulte Homes of NJ, Limited Partnership",
@@ -1180,7 +1181,7 @@
     "attorney": "Stephen Joseph, Esq",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "c variance"
+     "c variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM November 25, 2025 MEETING",
@@ -1262,7 +1263,8 @@
     "attorney": "Thomas Leane, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with variances"
+     "Preliminary and Final Major Site Plan",
+     "variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO FEBRUARY 24, 2026",
@@ -1277,7 +1279,8 @@
     "attorney": "Stephen Joseph, Esq",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Minor Site Plan with \u2018c\u2019 Variances"
+     "Minor Site Plan",
+     "\u2018c\u2019 Variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO FEBRUARY 24, 2026",
@@ -1292,7 +1295,8 @@
     "attorney": "Thomas Leane Jr., Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "\u2018c\u2019 variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO FEBRUARY 24, 2026",
@@ -1307,7 +1311,8 @@
     "attorney": "Jarrold Kaminsky, Esq.",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Minor Site Plan with \u2018c\u2019 Variances"
+     "Minor Site Plan",
+     "\u2018c\u2019 Variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITHOUT PRESERVATION OF NOTICE TO FEBRUARY 24, 2026",
@@ -1322,7 +1327,8 @@
     "attorney": "Thomas P. Leane, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with Variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with Variances"
+     "Preliminary and Final Major Site Plan",
+     "Variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO FEBRUARY 24, 2026",
@@ -1382,7 +1388,8 @@
     "attorney": "Thomas P. Leane, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "\u2018c\u2019 variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED TO THE MARCH 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
@@ -1397,7 +1404,8 @@
     "attorney": "Charles Harrington, Esq",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "\u2018c\u2019 variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED TO THE MARCH 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
@@ -1472,7 +1480,8 @@
     "attorney": "James C. McCann",
     "proposal": "1-year Extension with \u2018c\u2019 variance",
     "relief_sought": [
-     "1-year Extension with \u2018c\u2019 variance"
+     "1-year Extension",
+     "\u2018c\u2019 variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED TO THE FEBRUARY 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
@@ -1487,7 +1496,7 @@
     "attorney": "Nicholas Cherami, Esq",
     "proposal": "Amendment to Previous Approval P18-120",
     "relief_sought": [
-     "Amendment to Previous Approval P18-120"
+     "Amendment to Previous Approval"
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM THE DECEMBER 9TH, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE",
@@ -1502,23 +1511,22 @@
     "attorney": "James C. McCann, Esq.",
     "proposal": "Preliminary and Final Major Site Plan and Interim Use",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan and Interim Use"
+     "Preliminary and Final Major Site Plan",
+     "Interim Use"
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM THE DECEMBER 9TH, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5f?tab=attachments"
    },
    {
-    "case_number": "P2024-0229",
+    "case_number": "P2024\u20130229",
     "address": null,
     "block": null,
     "lot": null,
     "applicant": "Pulte Homes of NJ, Limited Partnership",
     "attorney": "James C. McCann, Esq.",
     "proposal": "Review and discussion of Master Plan Amendment within Caven Point Redevelopment Plan",
-    "relief_sought": [
-     "Review and discussion of Master Plan Amendment within Caven Point Redevelopment Plan"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED FROM THE DECEMBER 9TH, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/cda7b21a-b29f-44b6-b618-4ecb917f1af7?tab=attachments"
@@ -1547,7 +1555,9 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variance and conditional use",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variance and conditional use"
+     "Preliminary and Final Major Site Plan",
+     "\u2018c\u2019 variance",
+     "conditional use"
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM THE DECEMBER 9TH, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE",
@@ -1562,7 +1572,8 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Minor Subdivision with \u2018c\u2019 variances",
     "relief_sought": [
-     "Minor Subdivision with \u2018c\u2019 variances"
+     "Minor Subdivision",
+     "\u2018c\u2019 variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM THE DECEMBER 9TH, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE",
@@ -1675,7 +1686,7 @@
    },
    {
     "case_number": "P2025-0167",
-    "address": "NJSH Route 440 and 8 NJSH Route 185",
+    "address": null,
     "block": "30305",
     "lot": "2, 3, 4, 5.01",
     "applicant": "MCR RT 440 JC, LLC",
@@ -1727,7 +1738,8 @@
     "attorney": "Charles Harrington III, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "\u2018c\u2019 variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM THE DECEMBER 9TH, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE",
@@ -1787,7 +1799,8 @@
     "attorney": "Eugene P. O\u2019Connell, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "\u2018c\u2019 variances"
     ],
     "action": "scheduled",
     "action_detail": null,
@@ -1893,7 +1906,7 @@
     "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED TO MARCH 10, 2026, REGULAR MEETING WITH PRESERVATION OF NOTICE",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5?tab=attachments"
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5f?tab=attachments"
    },
    {
     "case_number": "P2024\u20130229",
@@ -2025,8 +2038,8 @@
     "attorney": "Thomas P. Leane, Esq.",
     "proposal": "1-year extension",
     "relief_sought": [],
-    "action": "other",
-    "action_detail": "Second extension of Case P21-035 or approval to construct a 7-story residential building with 17 dwelling units and 7 parking spaces.",
+    "action": "carried",
+    "action_detail": "CARRIED FROM FEBRUARY 10TH, 2026, MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/54275b87-9df2-4bfa-b63c-6cfb431253fa?tab=attachments"
    },
    {
@@ -2263,8 +2276,8 @@
     "proposal": "Review and discussion of amendments to the Grand Jersey Redevelopment Plan to implement the Gilchrist Street Recreation Area Requirements and other related updates.",
     "relief_sought": [],
     "action": "other",
-    "action_detail": "Study of the amendment was authorized by council resolution 25-132. Formal action may be taken.",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/48329958-9919-4009-a959-442145dfcbcc?tab=attachments"
+    "action_detail": null,
+    "energov_url": null
    },
    {
     "case_number": "P2025-0106",
@@ -2276,7 +2289,7 @@
     "proposal": "Preliminary and Final Major Site plan amendments",
     "relief_sought": [],
     "action": "other",
-    "action_detail": "Amendments to previously approved eight (8) story building containing 55 dwelling units, 14 parking spaces.",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/28bd08e9-a24f-4359-84ea-291210e3ade9?tab=attachments"
    },
    {
@@ -2289,7 +2302,7 @@
     "proposal": "Site Plan Amendment",
     "relief_sought": [],
     "action": "other",
-    "action_detail": "Amendment to approval of 6 and 8 story building with 340 units and 206 parking spaces including an increase of parking count from 206 to 223 parking spaces",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/02ea7d10-b428-4ee1-9e28-60179fb67354?tab=attachments"
    },
    {
@@ -2304,7 +2317,7 @@
      "maximum building height"
     ],
     "action": "other",
-    "action_detail": "The Applicant proposes to demolish the existing improvements and construct a 3-story 5-unit multifamily dwelling with 4 off-street parking spaces.",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/64ed239a-724a-48c2-80ec-e516ed9d52d8?tab=attachments"
    },
    {
@@ -2317,8 +2330,8 @@
     "proposal": "Preliminary and Final Major Site Plan Approval",
     "relief_sought": [],
     "action": "other",
-    "action_detail": "Five-story mixed-used structure containing 38 dwelling units and 2,192 square feet of commercial space.",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a1269290-474f-467b-b9b6-b30030dabe2a?tab=attachments"
+    "action_detail": null,
+    "energov_url": null
    },
    {
     "case_number": "P2025-0032",
@@ -2333,8 +2346,8 @@
      "Rear Setback"
     ],
     "action": "other",
-    "action_detail": "Preliminary and Final Major Site plan for new five-story mixed-use building with five commercial units on the ground floor and thirty residential units on the upper floors.",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/eaa57143-4fc6-48e1-b2d8-d37b52283c89?tab=attachments"
+    "action_detail": null,
+    "energov_url": null
    },
    {
     "case_number": "P2025-0226",
@@ -2346,8 +2359,8 @@
     "proposal": "Preliminary and Final Major Site Plan Approval",
     "relief_sought": [],
     "action": "other",
-    "action_detail": "Conversion of vacant religious dormitory into a fourteen (14) unit multi-family building.",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/b2acb690-ecf3-4136-81f3-6f249740df29?tab=attachments"
+    "action_detail": null,
+    "energov_url": null
    },
    {
     "case_number": "P2025-0258",
@@ -2361,8 +2374,8 @@
      "Reduction in lot size"
     ],
     "action": "other",
-    "action_detail": "Boundary line adjustment where existing building on Lot 2 encroaches onto Lot 1.",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a533ccaa-8516-4702-b7ed-3529e5f81e32?tab=attachments"
+    "action_detail": null,
+    "energov_url": null
    },
    {
     "case_number": "P2025-0196",
@@ -2376,8 +2389,8 @@
      "Parking aisle requirements"
     ],
     "action": "other",
-    "action_detail": "New 3-story residential project with 3 dwelling units.",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/66e544a3-ca96-4f81-90d9-93cf12d668b5?tab=attachments"
+    "action_detail": null,
+    "energov_url": null
    }
   ]
  },
@@ -2612,6 +2625,51 @@
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/0a014432-524e-49e0-b40c-ae81a5bb995d?tab=attachments"
    },
    {
+    "case_number": "P2025-0008",
+    "address": "68 Wayne St",
+    "block": "12901",
+    "lot": "29",
+    "applicant": "68 WAYNE REALTY LLC",
+    "attorney": "Stephen Joseph",
+    "proposal": "Minor Site Plan",
+    "relief_sought": [
+     "Minor Site Plan"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/e91c40de-3f74-4012-b251-8941f100029e"
+   },
+   {
+    "case_number": "P2025-0009",
+    "address": "66 Wayne St",
+    "block": "12901",
+    "lot": "28",
+    "applicant": "68 WAYNE REALTY LLC",
+    "attorney": "Stephen Joseph",
+    "proposal": "Minor Site Plan",
+    "relief_sought": [
+     "Minor Site Plan"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/ada95daf-d07d-4b47-b5d0-7b91b4021bde"
+   },
+   {
+    "case_number": "P2025-0099",
+    "address": "53 Beacon Ave",
+    "block": "5905",
+    "lot": "14",
+    "applicant": "Neel and Avani Patel",
+    "attorney": "Benjamin Wine, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan",
+    "relief_sought": [
+     "Preliminary and Final Major Site Plan"
+    ],
+    "action": "carried",
+    "action_detail": "CARRIED FROM FEBRUARY 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/950e25b1-6148-4676-8b70-d37ab4f86c75?tab=attachments"
+   },
+   {
     "case_number": "P2024-0182",
     "address": "200 Chapel Avenue",
     "block": "27503",
@@ -2787,7 +2845,7 @@
     "proposal": "Preliminary and Final Major Site Plan",
     "relief_sought": [],
     "action": "carried",
-    "action_detail": "CARRIED TO April 14, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
+    "action_detail": "CARRIED TO April 14, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/950e25b1-6148-4676-8b70-d37ab4f86c75?tab=attachments"
    },
    {
@@ -2800,7 +2858,7 @@
     "proposal": "Preliminary and Final Major Site Plan and Interim Use",
     "relief_sought": [],
     "action": "carried",
-    "action_detail": "CARRIED TO April 28, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
+    "action_detail": "CARRIED TO April 28, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5f?tab=attachments"
    },
    {
@@ -2813,7 +2871,7 @@
     "proposal": "Review and discussion of Master Plan Amendment within Caven Point Redevelopment Plan",
     "relief_sought": [],
     "action": "carried",
-    "action_detail": "CARRIED TO April 28, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
+    "action_detail": "CARRIED TO April 28, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/cda7b21a-b29f-44b6-b618-4ecb917f1af7?tab=attachments"
    },
    {
@@ -2826,7 +2884,7 @@
     "proposal": "Preliminary and Final Major Site Plan",
     "relief_sought": [],
     "action": "carried",
-    "action_detail": "CARRIED TO April 28, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
+    "action_detail": "CARRIED TO April 28, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/bca5fff3-6588-436b-9783-d86985b3cfd2?tab=attachments"
    },
    {
@@ -2839,7 +2897,7 @@
     "proposal": "Minor Site Plan",
     "relief_sought": [],
     "action": "carried",
-    "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
+    "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/0a014432-524e-49e0-b40c-ae81a5bb995d?tab=attachments"
    },
    {
@@ -2852,7 +2910,7 @@
     "proposal": "Minor Site Plan",
     "relief_sought": [],
     "action": "carried",
-    "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
+    "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/f7b3efa5-cf30-4783-b062-9ddabf68f3e2?tab=attachments"
    },
    {
@@ -2864,11 +2922,10 @@
     "attorney": "Charles Harrington, Esq",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "'c' variances"
+     "c variance"
     ],
     "action": "carried",
-    "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
+    "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/54adfdce-9c81-4af8-ac68-10904f29584f?tab=attachments"
    },
    {
@@ -2880,12 +2937,437 @@
     "attorney": "Thomas P. Leane, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "'c' variances"
+     "c variance"
     ],
     "action": "carried",
-    "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
+    "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/46b2cc55-d620-4b7b-b883-0cf0f1b7e978"
+   },
+   {
+    "case_number": "2025-0248",
+    "address": "364 Sixth Street",
+    "block": "9803",
+    "lot": "8",
+    "applicant": "362-364 Sixth Street LLC",
+    "attorney": "Thomas P. Leane, Esq.",
+    "proposal": "1-year extension",
+    "relief_sought": [],
+    "action": "carried",
+    "action_detail": "CARRIED FROM MARCH 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/54275b87-9df2-4bfa-b63c-6cfb431253fa?tab=attachments"
+   },
+   {
+    "case_number": "P2026-0016",
+    "address": "2 6th St aka 16-60 6th St",
+    "block": "7302",
+    "lot": "55.01 & 55.02",
+    "applicant": "Newport Associates Development Company",
+    "attorney": "Eric D. McCullough, Esq.",
+    "proposal": "Site Plan Extension",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/54e29ef1-d83c-4cf3-b156-10997c39373d"
+   },
+   {
+    "case_number": "P2026-0015",
+    "address": "344 2nd St",
+    "block": "11107",
+    "lot": "6",
+    "applicant": "Gary Mazer",
+    "attorney": "Michael Higgins, Esq.",
+    "proposal": "Site Plan Extension",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/64acb41a-7116-448e-98f1-917c8f374cb3?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0227",
+    "address": "39 Regent Street",
+    "block": "14004",
+    "lot": "1",
+    "applicant": "Liberty Harbor Holding, LLC",
+    "attorney": "Marjorie M. McInerney, Esq.",
+    "proposal": "Site Plan Amendment",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/f5bf0815-0b61-4c9c-830f-855ba21ad2b4?tab=attachments"
+   },
+   {
+    "case_number": "P2024-0064",
+    "address": "103, 105 & 107 Monticello Avenue",
+    "block": "17906",
+    "lot": "25, 26, 27",
+    "applicant": "Ibrahim Fayed",
+    "attorney": "Eugene P. O'Connell",
+    "proposal": "Preliminary and Final Major Site Plan",
+    "relief_sought": [],
+    "action": "carried",
+    "action_detail": "CARRIED FROM FEBRUARY 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/d64e7f83-c2b4-4b2d-9b47-f9b67cf3042a?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0167",
+    "address": "NJSH Route 440 and 8 NJSH Route 185",
+    "block": "30305",
+    "lot": "2, 3, 4, 5.01",
+    "applicant": "MCR RT 440 JC, LLC",
+    "attorney": "Donald M. Pepe, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan with variances",
+    "relief_sought": [
+     "chain link fence"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/fd03156f-f3f9-40c6-b72d-a948b394bcb1?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0130",
+    "address": "626 Communipaw Ave",
+    "block": "17905",
+    "lot": "10, 13, 14, 15",
+    "applicant": "Mikov Acquisitions LLC",
+    "attorney": "Charles Harrington, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan",
+    "relief_sought": [],
+    "action": "carried",
+    "action_detail": "CARRIED FROM FEBRUARY 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/1e0711ce-b8c8-43d3-badd-83c745b517ca?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0144",
+    "address": "500 Washington Blvd",
+    "block": "7302",
+    "lot": "52 and 53",
+    "applicant": "Newport Associates Development Company",
+    "attorney": "Chris Murphy, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan",
+    "relief_sought": [],
+    "action": "carried",
+    "action_detail": "CARRIED FROM FEBRUARY 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/811db937-712b-4922-9998-df75b8723b53"
+   },
+   {
+    "case_number": "P2025-0129",
+    "address": "2859-2873 Kennedy Blvd",
+    "block": "10601",
+    "lot": "43 to 48",
+    "applicant": "Kennedy Blvd Acquisitions LLC",
+    "attorney": "Donald M. Pepe",
+    "proposal": "Preliminary and Final Major Site Plan with variances",
+    "relief_sought": [
+     "height in stories",
+     "commercial use bonus building height",
+     "ground floor minimum floor-to-ceiling height",
+     "minimum storefront glazing requirement",
+     "loading minimum apron length",
+     "loading minimum deck approach",
+     "loading circulation requirements",
+     "rooftop mechanical equipment screening",
+     "Rooftop appurtenance maximum coverage",
+     "Rooftop appurtenance minimum setback",
+     "JC forestry standards"
+    ],
+    "action": "carried",
+    "action_detail": "CARRIED FROM FEBRUARY 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/b0b9fe90-26c7-4205-9376-48957ab51d78?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0106",
+    "address": "342 Johnston Avenue",
+    "block": "17506",
+    "lot": "11",
+    "applicant": "342 Johnston Equities, LLC",
+    "attorney": "Thomas Leane, Esq.",
+    "proposal": "Preliminary and Final Major Site plan amendments",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/28bd08e9-a24f-4359-84ea-291210e3ade9?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0233",
+    "address": "3 New York Ave",
+    "block": "6001",
+    "lot": "36",
+    "applicant": "Devan PropCo, LLC",
+    "attorney": "Robert A. Verdibello, Esq",
+    "proposal": "Site Plan Amendment",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/02ea7d10-b428-4ee1-9e28-60179fb67354?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0068",
+    "address": "597 Marin Boulevard aka 166 4th Street",
+    "block": "7104",
+    "lot": "3",
+    "applicant": "Namdar Group LLC",
+    "attorney": "Thomas Leane, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan with variances",
+    "relief_sought": [
+     "height in stories",
+     "height in feet",
+     "minimum number of street trees",
+     "maximum street tree distance",
+     "front yard setback (overhangs)",
+     "bicycle circulation and lane width requirements for Marin Blvd."
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/7e311bdb-ea27-4ced-bf5c-636025a755e1?tab=attachments"
+   },
+   {
+    "case_number": "P23-043",
+    "address": "300 Communipaw Avenue",
+    "block": "15802",
+    "lot": "25.01",
+    "applicant": "Not provided",
+    "attorney": "Eugene P. O\u2019Connell, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
+    "relief_sought": [
+     "Green Area Ratio"
+    ],
+    "action": "carried",
+    "action_detail": "CARRIED FROM FEBRUARY 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/1A20959C-DB03-41E5-8E7E-FB399CD692B8?tab=attachments"
+   },
+   {
+    "case_number": "P20-168",
+    "address": "417-427 Hoboken Avenue",
+    "block": "Not provided",
+    "lot": "Not provided",
+    "applicant": "Delancey Development, LLC",
+    "attorney": "Patrick Conlon, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://data.jerseycitynj.gov/explore/dataset/p20-168-for-preliminary-and-final-major-site-plan-address-417-427-hoboken-avenue/information/"
+   },
+   {
+    "case_number": "P2024-0106",
+    "address": "120 Theodore Conrad Drive (aka 120 Edward Hart Drive)",
+    "block": "21507",
+    "lot": "3",
+    "applicant": "Titan Filosa, LLC",
+    "attorney": "Thomas Leane Jr., Esq.",
+    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
+    "relief_sought": [
+     "Parking design standards",
+     "street design standards"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/0d82c76f-3cd0-45b9-acf0-3512354d8231?tab=attachments"
+   },
+   {
+    "case_number": "P2024-0240",
+    "address": "916 & 918 West Side Avenue",
+    "block": "12001",
+    "lot": "34, 35",
+    "applicant": "Prashant Shah",
+    "attorney": "Jarrold Kaminsky, Esq.",
+    "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
+    "relief_sought": [
+     "Bicycle parking location"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/aed36d67-3423-4a18-b4b2-376adcd19c13?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0160",
+    "address": "89 Ocean Avenue",
+    "block": "29301",
+    "lot": "22-25",
+    "applicant": "Ocean Avenue Developers NJ LLC",
+    "attorney": "Thomas P. Leane, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan with Variances",
+    "relief_sought": [],
+    "action": "carried",
+    "action_detail": "CARRIED FROM JANURARY 27, 2026, WITH PRESERVATION OF NOTICE",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/2f2ae120-98f5-4c98-8e99-575c7e7e8b0b?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0067",
+    "address": "8-16 Lott Street & 625-639 Newark Avenue",
+    "block": "8001",
+    "lot": "16-23",
+    "applicant": "Homestead Market, LLC",
+    "attorney": "Charles Harrington III, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
+    "relief_sought": [
+     "Project does not comply with Tower on a base requirements (tower front, side and rear setbacks, max diagonal dimension for residential/hotel)",
+     "minimum retail depth",
+     "minimum loading spaces",
+     "minimum front yard for Central Avenue",
+     "minimum sidewalk requirements for Central Avenue"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a3811e12-f678-422b-8c15-723c31bf635c?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0166",
+    "address": "186 Terrace Avenue",
+    "block": "2003",
+    "lot": "29",
+    "applicant": "186 Terrace Development LLC",
+    "attorney": "Benjamin Wine, Esq.",
+    "proposal": "Minor Site Plan with \u2018c\u2019 variance",
+    "relief_sought": [
+     "maximum building height"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/64ed239a-724a-48c2-80ec-e516ed9d52d8?tab=attachments"
+   },
+   {
+    "case_number": "P2024-0212",
+    "address": "792 Communipaw Ave",
+    "block": "18301",
+    "lot": "67",
+    "applicant": "792 Communipaw Holdings LLC",
+    "attorney": "Benjamin Wine, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a1269290-474f-467b-b9b6-b30030dabe2a?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0032",
+    "address": "662 Communipaw Ave",
+    "block": "18406",
+    "lot": "19",
+    "applicant": "517 Bergen LLC",
+    "attorney": "Michael Higgins, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances",
+    "relief_sought": [
+     "Building Height",
+     "Rear Setback"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/eaa57143-4fc6-48e1-b2d8-d37b52283c89?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0087",
+    "address": "141 Oxford Avenue",
+    "block": "19301",
+    "lot": "4",
+    "applicant": "141-143 Oxford Ave, LLC",
+    "attorney": "Zully Rosado",
+    "proposal": "Minor Subdivision with \u2018c\u2019 Variances",
+    "relief_sought": [
+     "Minimum lot area of proposed Lot 4.01"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/1f4e1f8e-d56a-4c38-8567-db86a42aa272"
+   },
+   {
+    "case_number": "P2025-0131",
+    "address": "61 Prospect St",
+    "block": "5802",
+    "lot": "6",
+    "applicant": "61 Prospect, LLC",
+    "attorney": "James J. Burke",
+    "proposal": "Minor Subdivision",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/0647d4ad-3c49-4076-98d5-72ff110b8612"
+   },
+   {
+    "case_number": "P2025-0226",
+    "address": "183 Bayview Ave",
+    "block": "24001",
+    "lot": "2",
+    "applicant": "183 Bayview SPE JCP001 LLC",
+    "attorney": "Charles Harrington, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/b2acb690-ecf3-4136-81f3-6f249740df29?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0258",
+    "address": "183-193 Bayview Ave",
+    "block": "24001",
+    "lot": "1, 2",
+    "applicant": "183 Bayview SPE JCP001 LLC",
+    "attorney": "Charles Harrington, Esq.",
+    "proposal": "Minor Subdivision with \u201cc\u201d Variance",
+    "relief_sought": [
+     "Reduction in lot size"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a533ccaa-8516-4702-b7ed-3529e5f81e32?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0196",
+    "address": "7 Orchard St",
+    "block": "15201",
+    "lot": "47",
+    "applicant": "7 Orchard JC LLC",
+    "attorney": "Veronica Chmiel",
+    "proposal": "Minor Site Plan with \u2018c\u2019 Variance",
+    "relief_sought": [
+     "Parking aisle requirements"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/66e544a3-ca96-4f81-90d9-93cf12d668b5?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0190",
+    "address": "311 Third St",
+    "block": "11106",
+    "lot": "4",
+    "applicant": "311 3rd SPE, LLC",
+    "attorney": "Stephen Joseph, Esq.",
+    "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
+    "relief_sought": [
+     "Rear yard setback",
+     "maximum building coverage",
+     "maximum lot coverage"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/4c6be5f3-802e-45d9-81a7-7844080e839d?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0191",
+    "address": "44 Coles St",
+    "block": "11108",
+    "lot": "41",
+    "applicant": "44 Coles SPE, LLC",
+    "attorney": "Stephen Joseph, Esq.",
+    "proposal": "Minor Site Plan",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/0a347b4b-dee5-4295-be33-be6e01d0cfad?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0176",
+    "address": "723 Grand St",
+    "block": "17202",
+    "lot": "1.01",
+    "applicant": "John 723 LLC",
+    "attorney": "Charles Harrington, Esq.",
+    "proposal": "Preliminary and Final Major Site Plan",
+    "relief_sought": [],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/4d9dd82b-2022-4442-aa8a-e724181e601f?tab=attachments"
    }
   ]
  },
@@ -3159,7 +3641,8 @@
     "attorney": "James C. McCann, Esq.",
     "proposal": "Preliminary and Final Major Site Plan and Interim Use",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan"
+     "Preliminary and Final Major Site Plan",
+     "Interim Use"
     ],
     "action": "carried",
     "action_detail": "CARRIED TO APRIL 28, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
@@ -3217,11 +3700,12 @@
     "attorney": "Thomas P. Leane, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "'c' variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED TO May 12, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/46b2cc55-d620-4b7b-b883-0cf0f1b7e978"
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/46b2cc55-d620-4b7b-b883-0cf0f1b7e978?tab=attachments"
    },
    {
     "case_number": "P2025-0106",
@@ -3247,7 +3731,8 @@
     "attorney": "Thomas Leane, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with variances"
+     "Preliminary and Final Major Site Plan",
+     "variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26, 2026 with preservation of notice",
@@ -3262,7 +3747,8 @@
     "attorney": "Eugene P. O\u2019Connell, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variance",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variance"
+     "Preliminary and Final Major Site Plan",
+     "'c' variance"
     ],
     "action": "adjourned",
     "action_detail": "Adjourned to May 26, 2026 with preservation of notice",
@@ -3292,7 +3778,8 @@
     "attorney": "Thomas Leane Jr., Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "'c' variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26, 2026 with preservation of notice",
@@ -3307,7 +3794,8 @@
     "attorney": "Jarrold Kaminsky, Esq.",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Minor Site Plan with \u2018c\u2019 Variances"
+     "Minor Site Plan",
+     "'c' Variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26, 2026 with preservation of notice",
@@ -3322,7 +3810,8 @@
     "attorney": "Thomas P. Leane, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with Variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with Variances"
+     "Preliminary and Final Major Site Plan",
+     "Variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26, 2026 with preservation of notice",
@@ -3337,7 +3826,8 @@
     "attorney": "Charles Harrington III, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "'c' variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26, 2026 with preservation of notice",
@@ -3352,7 +3842,8 @@
     "attorney": "Michael Higgins, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances"
+     "Preliminary and Final Major Site Plan",
+     "'c' Variances"
     ],
     "action": "carried",
     "action_detail": "Carried to April 28, 2026 preservation of notice",
@@ -3367,7 +3858,8 @@
     "attorney": "Zully Rosado",
     "proposal": "Minor Subdivision with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Minor Subdivision with \u2018c\u2019 Variances"
+     "Minor Subdivision",
+     "'c' Variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 12, 2026 with preservation of notice.",
@@ -3397,7 +3889,8 @@
     "attorney": "Veronica Chmiel",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variance",
     "relief_sought": [
-     "Minor Site Plan with \u2018c\u2019 Variance"
+     "Minor Site Plan",
+     "'c' Variance"
     ],
     "action": "carried",
     "action_detail": "Carried to May 12, 2026 with preservation of notice",
@@ -3412,7 +3905,8 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Minor Site Plan with \u2018c\u2019 Variances"
+     "Minor Site Plan",
+     "'c' Variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 12, 2026 with preservation of notice",
@@ -3457,7 +3951,8 @@
     "attorney": "Jarrold Kaminsky, Esq.",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Minor Site Plan with \u2018c\u2019 Variances"
+     "Minor Site Plan",
+     "'c' Variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26th, 2026 with preservation of notice",
@@ -3485,7 +3980,8 @@
     "attorney": "Donald M. Pepe",
     "proposal": "Preliminary and Final Major Site Plan with variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with variances"
+     "Preliminary and Final Major Site Plan",
+     "variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM FEBRUARY 10, 2026 AND MARCH 24, 2026 WITH PRESERVATION OF NOTICE. MATTER OPENED. NO TESTIMONY TAKEN.",
@@ -3500,7 +3996,7 @@
     "attorney": "Quinn, Christopher, Esq.",
     "proposal": "Minor Site Plan \u2013 Wireless Communication Antenna",
     "relief_sought": [
-     "Minor Site Plan \u2013 Wireless Communication Antenna"
+     "Minor Site Plan"
     ],
     "action": "scheduled",
     "action_detail": null,
@@ -3530,7 +4026,8 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Minor Subdivision with \u2018c\u2019 variance",
     "relief_sought": [
-     "Minor Subdivision with \u2018c\u2019 variance"
+     "Minor Subdivision",
+     "'c' variance"
     ],
     "action": "scheduled",
     "action_detail": null,
@@ -3544,9 +4041,7 @@
     "applicant": "155 Newark Ave LLC",
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Administrative Amendment",
-    "relief_sought": [
-     "Administrative Amendment"
-    ],
+    "relief_sought": [],
     "action": "scheduled",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/18ffb5c4-f3b0-4fc6-b553-8663e32ace99?tab=attachments"
@@ -3602,9 +4097,7 @@
     "applicant": "Neel and Avani Patel",
     "attorney": "Benjamin T.F. Wine, Esq.",
     "proposal": "Preliminary and Final Major Site Plan",
-    "relief_sought": [
-     "Preliminary and Final Major Site Plan"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED FROM FEBRUARY 10, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/950e25b1-6148-4676-8b70-d37ab4f86c75?tab=attachments"
@@ -3616,7 +4109,7 @@
     "lot": null,
     "applicant": "Terry Developments LLC",
     "attorney": null,
-    "proposal": "Review and discussion of amendments to the Jackson Hill Redevelopment Plan regarding the expansion of the Transit Proximity Bonus.",
+    "proposal": "Review and discussion of amendments to the Jackson Hill Redevelopment Plan regarding the expansion of the Transit Proximity Bonus. Study of an amendment authorized by council resolution 25-679. Formal action may be taken.",
     "relief_sought": [],
     "action": "scheduled",
     "action_detail": null,
@@ -3631,7 +4124,8 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018C\u2019 Variance",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018C\u2019 Variance"
+     "Preliminary and Final Major Site Plan",
+     "'C' Variance"
     ],
     "action": "scheduled",
     "action_detail": null,
@@ -3645,9 +4139,7 @@
     "applicant": "500 Summit Avenue Owner LLC",
     "attorney": "Gerard Pizzillo, Esq.",
     "proposal": "Preliminary Major Site Plan",
-    "relief_sought": [
-     "Preliminary Major Site Plan"
-    ],
+    "relief_sought": [],
     "action": "scheduled",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/fbbe7742-5cd8-466c-8115-2cf85083c4fe?tab=attachments"
@@ -3661,7 +4153,8 @@
     "attorney": "Charles Harrington III, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan",
+     "'c' variances"
     ],
     "action": "scheduled",
     "action_detail": null,
@@ -3681,7 +4174,7 @@
     "lot": null,
     "applicant": "69 Lake Realty LLC",
     "attorney": "Benjamin Wine, Esq.",
-    "proposal": null,
+    "proposal": "Minor Site Plan",
     "relief_sought": [
      "Minor Site Plan"
     ],
@@ -3696,7 +4189,7 @@
     "lot": null,
     "applicant": "33-39 Division Street, LLC",
     "attorney": "Thomas P. Leane, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
      "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
     ],
@@ -3711,7 +4204,7 @@
     "lot": null,
     "applicant": "342 Johnston Equities, LLC",
     "attorney": "Thomas Leane, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site plan amendments",
     "relief_sought": [
      "Preliminary and Final Major Site plan amendments"
     ],
@@ -3726,7 +4219,7 @@
     "lot": null,
     "applicant": "Namdar Group LLC",
     "attorney": "Thomas Leane, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan with variances",
     "relief_sought": [
      "Preliminary and Final Major Site Plan with variances"
     ],
@@ -3741,7 +4234,7 @@
     "lot": null,
     "applicant": "95 Van Dam Corp.",
     "attorney": "Eugene P. O\u2019Connell, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variance",
     "relief_sought": [
      "Preliminary and Final Major Site Plan with \u2018c\u2019 variance"
     ],
@@ -3756,7 +4249,7 @@
     "lot": null,
     "applicant": "Delancey Development, LLC",
     "attorney": "Patrick Conlon, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan",
     "relief_sought": [
      "Preliminary and Final Major Site Plan"
     ],
@@ -3771,7 +4264,7 @@
     "lot": null,
     "applicant": "Titan Filosa, LLC",
     "attorney": "Thomas Leane Jr., Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
      "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
     ],
@@ -3786,7 +4279,7 @@
     "lot": null,
     "applicant": "Ocean Avenue Developers NJ LLC",
     "attorney": "Thomas P. Leane, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan with Variances",
     "relief_sought": [
      "Preliminary and Final Major Site Plan with Variances"
     ],
@@ -3801,7 +4294,7 @@
     "lot": null,
     "applicant": "Homestead Market, LLC",
     "attorney": "Charles Harrington III, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
      "Preliminary and Final Major Site Plan with \u2018c\u2019 variances"
     ],
@@ -3816,7 +4309,7 @@
     "lot": null,
     "applicant": "141-143 Oxford Ave, LLC",
     "attorney": "Zully Rosado",
-    "proposal": null,
+    "proposal": "Minor Subdivision with \u2018c\u2019 Variances",
     "relief_sought": [
      "Minor Subdivision with \u2018c\u2019 Variances"
     ],
@@ -3831,7 +4324,7 @@
     "lot": null,
     "applicant": "7 Orchard JC LLC",
     "attorney": "Veronica Chmiel",
-    "proposal": null,
+    "proposal": "Minor Site Plan with \u2018c\u2019 Variance",
     "relief_sought": [
      "Minor Site Plan with \u2018c\u2019 Variance"
     ],
@@ -3846,7 +4339,7 @@
     "lot": null,
     "applicant": "311 3rd SPE, LLC",
     "attorney": "Stephen Joseph, Esq.",
-    "proposal": null,
+    "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
      "Minor Site Plan with \u2018c\u2019 Variances"
     ],
@@ -3861,7 +4354,7 @@
     "lot": null,
     "applicant": "44 Coles SPE, LLC",
     "attorney": "Stephen Joseph, Esq.",
-    "proposal": null,
+    "proposal": "Minor Site Plan",
     "relief_sought": [
      "Minor Site Plan"
     ],
@@ -3876,7 +4369,7 @@
     "lot": null,
     "applicant": "John 723 LLC",
     "attorney": "Charles Harrington, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan",
     "relief_sought": [
      "Preliminary and Final Major Site Plan"
     ],
@@ -3891,7 +4384,7 @@
     "lot": null,
     "applicant": "Prashant Shah",
     "attorney": "Jarrold Kaminsky, Esq.",
-    "proposal": null,
+    "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
      "Minor Site Plan with \u2018c\u2019 Variances"
     ],
@@ -3906,7 +4399,7 @@
     "lot": null,
     "applicant": "Chosen Square, LLC",
     "attorney": "Charles J. Harrington, Esq.",
-    "proposal": null,
+    "proposal": "Preliminary and Final Major Site Plan",
     "relief_sought": [
      "Preliminary and Final Major Site Plan"
     ],
@@ -3921,7 +4414,7 @@
     "lot": null,
     "applicant": "115 Neptune Ave LLC",
     "attorney": "Eugene O\u2019Connell, Esq.",
-    "proposal": null,
+    "proposal": "Minor Site Plan with \u2018c\u2019 variance",
     "relief_sought": [
      "Minor Site Plan with \u2018c\u2019 variance"
     ],
@@ -3936,7 +4429,7 @@
     "lot": null,
     "applicant": "117 Neptune Ave LLC",
     "attorney": "Eugene O\u2019Connell, Esq.",
-    "proposal": null,
+    "proposal": "Minor Site Plan with \u2018c\u2019 variance",
     "relief_sought": [
      "Minor Site Plan with \u2018c\u2019 variance"
     ],
@@ -3951,7 +4444,7 @@
     "lot": null,
     "applicant": "115 Neptune Ave LLC",
     "attorney": "Eugene O\u2019Connell, Esq.",
-    "proposal": null,
+    "proposal": "Minor Subdivision",
     "relief_sought": [
      "Minor Subdivision"
     ],
@@ -3980,8 +4473,10 @@
     "applicant": "Bedford Jersey City, LLC",
     "attorney": "Benjamin T.F. Wine, Esq.",
     "proposal": "One (1) Year Extension",
-    "relief_sought": [],
-    "action": "scheduled",
+    "relief_sought": [
+     "One (1) Year Extension"
+    ],
+    "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/eac22d2b-5b67-4682-960e-87ea9642b0e6?tab=attachments"
    },
@@ -3993,8 +4488,10 @@
     "applicant": "NC Housing Associates #200 Co.",
     "attorney": "Benjamin L. Lindeman, Esq.",
     "proposal": "One (1) Year Extension",
-    "relief_sought": [],
-    "action": "scheduled",
+    "relief_sought": [
+     "One (1) Year Extension"
+    ],
+    "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/6ac3dcc2-06b8-4064-83b5-28c7d17d7789?tab=attachments"
    },
@@ -4006,8 +4503,10 @@
     "applicant": "Deep Patel",
     "attorney": "Charles J. Harrington III, Esq.",
     "proposal": "Two One (1) Year Extensions",
-    "relief_sought": [],
-    "action": "scheduled",
+    "relief_sought": [
+     "One (1) Year Extension"
+    ],
+    "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f7d56dc-cce9-45a0-a1fb-8dcf384f49ae?tab=attachments"
    },
@@ -4019,8 +4518,10 @@
     "applicant": "214-216 Palisade Ave LLC",
     "attorney": "Rebecca L. Maioriello",
     "proposal": "Once (1) Year Extension",
-    "relief_sought": [],
-    "action": "scheduled",
+    "relief_sought": [
+     "Once (1) Year Extension"
+    ],
+    "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/c689ca85-e4c1-4bbb-81c9-d07aee91e5da"
    },
@@ -4032,8 +4533,10 @@
     "applicant": "Storage Works JC, LLC",
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Minor Subdivision with \u2018c\u2019 variance",
-    "relief_sought": [],
-    "action": "scheduled",
+    "relief_sought": [
+     "Minor Subdivision with \u2018c\u2019 variance"
+    ],
+    "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/f165850b-7068-426d-a5c0-c5d630ff6e6c?tab=attachments"
    },
@@ -4045,8 +4548,10 @@
     "applicant": "113-115 Oak JC, LLC",
     "attorney": "Michael Higgins",
     "proposal": "Minor Subdivision with \u2018c\u2019 Variances",
-    "relief_sought": [],
-    "action": "scheduled",
+    "relief_sought": [
+     "Minor Subdivision with \u2018c\u2019 Variances"
+    ],
+    "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9a03e85b-9fe8-44d9-8b59-1b008b26c21a"
    },
@@ -4058,7 +4563,9 @@
     "applicant": "61 Prospect, LLC",
     "attorney": "James J. Burke",
     "proposal": "Minor Subdivision",
-    "relief_sought": [],
+    "relief_sought": [
+     "Minor Subdivision"
+    ],
     "action": "carried",
     "action_detail": "CARRIED FROM MARCH 24, 2026, REGULAR MEETING WITH PRESERVATION OF NOTICE.",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/0647d4ad-3c49-4076-98d5-72ff110b8612"
@@ -4071,8 +4578,10 @@
     "applicant": "229 New York, LLC",
     "attorney": "James Burke, Esq.",
     "proposal": "Minor Subdivision",
-    "relief_sought": [],
-    "action": "scheduled",
+    "relief_sought": [
+     "Minor Subdivision"
+    ],
+    "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a90604e6-7f79-4da4-ae57-a28b28736e59?tab=attachments"
    },
@@ -4084,7 +4593,9 @@
     "applicant": "Pulte Homes of NJ, Limited Partnership",
     "attorney": "James C. McCann, Esq.",
     "proposal": "Preliminary and Final Major Site Plan and Interim Use",
-    "relief_sought": [],
+    "relief_sought": [
+     "Preliminary and Final Major Site Plan and Interim Use"
+    ],
     "action": "carried",
     "action_detail": "CARRIED FROM THE MARCH 24, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE. TESTIMONY TAKEN.",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5f?tab=attachments"
@@ -4110,7 +4621,9 @@
     "applicant": "517 Bergen LLC",
     "attorney": "Michael Higgins, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances",
-    "relief_sought": [],
+    "relief_sought": [
+     "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances"
+    ],
     "action": "carried",
     "action_detail": "CARRIED FROM THE MARCH 24, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE.",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/eaa57143-4fc6-48e1-b2d8-d37b52283c89?tab=attachments"
@@ -4123,8 +4636,10 @@
     "applicant": "Waverly Homes LLC",
     "attorney": "Stephen Joseph",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
-    "relief_sought": [],
-    "action": "scheduled",
+    "relief_sought": [
+     "Minor Site Plan with \u2018c\u2019 Variances"
+    ],
+    "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/3da77d67-8ff4-4a22-9349-ae72c7ae4912"
    }
@@ -4172,7 +4687,7 @@
     "attorney": "Eugene P. O\u2019Connell, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variance",
     "relief_sought": [
-     "c variance"
+     "'c' variance"
     ],
     "action": "adjourned",
     "action_detail": "Adjourned to May 26, 2026 with preservation of notice",
@@ -4200,7 +4715,7 @@
     "attorney": "Thomas Leane Jr., Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "c variances"
+     "'c' variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26, 2026 with preservation of notice",
@@ -4230,7 +4745,7 @@
     "attorney": "Charles Harrington III, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "c variances"
+     "'c' variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26, 2026 with preservation of notice",
@@ -4258,7 +4773,7 @@
     "attorney": "Jarrold Kaminsky, Esq.",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "c Variances"
+     "'c' Variances"
     ],
     "action": "carried",
     "action_detail": "CARRIED TO MAY 26, 2026, REGULAR MEETING WITH PRESERVATION OF NOTICE.",
@@ -4299,7 +4814,7 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "c variances"
+     "'c' variances"
     ],
     "action": "carried",
     "action_detail": "Carried to May 26, 2026 with preservation of notice",
@@ -4314,7 +4829,7 @@
     "attorney": "Thomas P. Leane, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "c variances"
+     "'c' variances"
     ],
     "action": "adjourned",
     "action_detail": "Adjourned to July 14, 2026 REGULAR MEETING.",
@@ -4329,8 +4844,8 @@
     "attorney": "Jennifer J. Bogdanski, Esq.",
     "proposal": "1-year Extension of Site Plan Approval",
     "relief_sought": [],
-    "action": "other",
-    "action_detail": "A formal request to extend the land use approval obtained under Case No. P21-026",
+    "action": "scheduled",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/8fd9c978-cd97-42f1-8c85-dfaafaba14e1?tab=attachments"
    },
    {
@@ -4342,8 +4857,8 @@
     "attorney": "Ben Wine, Esq.",
     "proposal": "1-year Extension of Site Plan Approval",
     "relief_sought": [],
-    "action": "other",
-    "action_detail": "The applicant seeks an extension of the approval pursuant to P2023-0044 to construct a four-story multifamily residential building consisting of 15 residential units and ancillary site improvements",
+    "action": "scheduled",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/63db296a-4ca5-406f-84de-2440e5729e98?tab=attachments"
    },
    {
@@ -4357,11 +4872,11 @@
     "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED FROM APRIL 28TH, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE. TESTIMONY TAKEN.",
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5f?tab=attachments"
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5?tab=attachments"
    },
    {
     "case_number": "P2024\u20130229",
-    "address": "Caven Point Redevelopment Plan",
+    "address": null,
     "block": null,
     "lot": null,
     "applicant": "Pulte Homes of NJ, Limited Partnership",
@@ -4396,8 +4911,8 @@
     "relief_sought": [
      "Minimum side yard setback."
     ],
-    "action": "other",
-    "action_detail": "Applicant proposes to subdivide an existing lot of 50 feet by 100 feet into two new lots of 25 feet by 100 feet each.",
+    "action": "scheduled",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9a03e85b-9fe8-44d9-8b59-1b008b26c21a"
    },
    {
@@ -4437,9 +4952,7 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Rear yard setback",
-     "maximum building coverage",
-     "maximum lot coverage"
+     "Rear yard setback, maximum building coverage, and maximum lot coverage."
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM MARCH 24, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
@@ -4506,8 +5019,8 @@
     "attorney": "Peter Cecinini, Esq.",
     "proposal": "Minor Subdivision",
     "relief_sought": [],
-    "action": "other",
-    "action_detail": "Applicant seeks to adjust the lot line between them to create two conforming 28.2' X 100' lots.",
+    "action": "scheduled",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/23c2e5f7-d46d-4095-959e-54b536fd4395?tab=attachments"
    },
    {
@@ -4519,11 +5032,7 @@
     "attorney": "Stephen Joseph",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Minimum rear yard setback",
-     "minimum front yard setback",
-     "minimum front yard landscaping",
-     "maximum front yard lot coverage",
-     "design."
+     "Minimum rear yard setback, minimum front yard setback, minimum front yard landscaping, maximum front yard lot coverage, design."
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM APRIL 28TH, 2026 REGULAR MEETING WITH PRESERVATION OF NOTICE.",
@@ -4538,8 +5047,7 @@
     "attorney": "Michael Higgins, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Building Height",
-     "Rear Setback"
+     "Building Height, Rear Setback"
     ],
     "action": "carried",
     "action_detail": "CARRIED FROM THE MARCH 24, 2025, REGULAR MEETING WITH PRESERVATION OF NOTICE.",
@@ -4597,8 +5105,8 @@
     "attorney": "Benjamin Wine, Esq.",
     "proposal": "Minor Subdivision",
     "relief_sought": [],
-    "action": "other",
-    "action_detail": "Applicant seeks approval to subdivide the Property into two (2) lots).",
+    "action": "scheduled",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/4ca5b553-59b8-49b8-ad03-f790dd6d663e?tab=attachments"
    },
    {
@@ -4610,8 +5118,8 @@
     "attorney": "Benjamin Wine, Esq.",
     "proposal": "Major Site Plan",
     "relief_sought": [],
-    "action": "other",
-    "action_detail": "Two (2) three- (3) family residences with ADUs in rear.",
+    "action": "scheduled",
+    "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/689c032c-bce1-4e18-9f55-74822fdaaddc?tab=attachments"
    }
   ]
@@ -4930,7 +5438,7 @@
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
      "Preliminary and Final Major Site Plan",
-     "tower front setback along Van Reipen",
+     "tower front setback along Van Reipen, Summit, and Pavonia Avenues",
      "tower side yard setback",
      "tower base sideline setback adjacent to lower density zone",
      "depth of retail/commercial space",
@@ -5182,7 +5690,7 @@
     ],
     "action": "heard",
     "action_detail": null,
-    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5?tab=attachments"
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/9f17838d-a284-4f7d-b1e4-ae5e7e3f5e5f?tab=attachments"
    }
   ]
  },
@@ -5323,7 +5831,8 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variance and conditional use",
     "relief_sought": [
-     "c Variance"
+     "c Variance",
+     "conditional use"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
@@ -5484,9 +5993,7 @@
     "applicant": "Neel and Avani Patel",
     "attorney": "Benjamin T.F. Wine, Esq.",
     "proposal": "Preliminary and Final Major Site Plan",
-    "relief_sought": [
-     "Preliminary and Final Major Site Plan"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/950e25b1-6148-4676-8b70-d37ab4f86c75?tab=attachments"
@@ -5499,9 +6006,7 @@
     "applicant": "100 Water Street Phase 2, LLC",
     "attorney": "James McCann, Esq.",
     "proposal": "Preliminary and Final Major Site Plan Amendment",
-    "relief_sought": [
-     "Preliminary and Final Major Site Plan Amendment"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/ca6aba44-6dc4-4e36-b05c-f09dc6dec4ac?tab=attachments"
@@ -5515,8 +6020,7 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018C\u2019 Variance",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "\u2018C\u2019 Variance"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
@@ -5530,9 +6034,7 @@
     "applicant": "95 Webster JC, LLC",
     "attorney": "Thomas P. Leane",
     "proposal": "Minor Site Plan",
-    "relief_sought": [
-     "Minor Site Plan"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/3bca070d-52d1-4e78-a1c7-e03728967cdb?tab=attachments"
@@ -5545,9 +6047,7 @@
     "applicant": "95 Webster JC, LLC",
     "attorney": "Thomas P. Leane",
     "proposal": "Minor Site Plan",
-    "relief_sought": [
-     "Minor Site Plan"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/1e12c7a5-8fcf-4b05-aa50-9903545ed795?tab=attachments"
@@ -5560,9 +6060,7 @@
     "applicant": "130 Central Holdings LLC",
     "attorney": "Eugene P. O'Connell",
     "proposal": "Preliminary and Final Major Site Plan",
-    "relief_sought": [
-     "Preliminary and Final Major Site Plan"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/fe22276f-b1cc-4f50-9b59-113e5603989a?tab=attachments"
@@ -5576,8 +6074,7 @@
     "attorney": "Eugene P. O\u2019Connell, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018C\u2019 Variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "\u2018C\u2019 Variances"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
@@ -5591,9 +6088,7 @@
     "applicant": "Bayfront Partners 32 Urban Renewal Commercial LP, Renewal LP,and Residential B LP",
     "attorney": "Brian Dempster, Esq.",
     "proposal": "Administrative Amendment with variance",
-    "relief_sought": [
-     "Administrative Amendment with variance"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/bff6d44b-1647-4b64-9f34-967ff13f35cf?tab=attachments"
@@ -5607,8 +6102,7 @@
     "attorney": "Ben Wine, Esq.",
     "proposal": "Preliminary & Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary & Final Major Site Plan",
-     "\u2018c\u2019 variances"
+     "c Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
@@ -5623,9 +6117,7 @@
     "attorney": "Stephen Joseph, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variance and conditional use",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "\u2018c\u2019 variance",
-     "conditional use"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
@@ -5640,8 +6132,7 @@
     "attorney": "Charles Harrington, Esq.",
     "proposal": "Minor site plan with \u2018c\u2019 variance",
     "relief_sought": [
-     "Minor site plan",
-     "\u2018c\u2019 variance"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO AUGUST 11TH MEETING",
@@ -5655,9 +6146,7 @@
     "applicant": "342 Johnston Equities, LLC",
     "attorney": "Thomas Leane, Esq.",
     "proposal": "Preliminary and Final Major Site plan amendments",
-    "relief_sought": [
-     "Preliminary and Final Major Site plan amendments"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED TO JULY 28TH MEETING AND WILL RENOTICE TESTIMONY TAKEN.",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/28bd08e9-a24f-4359-84ea-291210e3ade9?tab=attachments"
@@ -5671,8 +6160,7 @@
     "attorney": "Jarrold Kaminsky, Esq.",
     "proposal": "Minor Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Minor Site Plan",
-     "\u2018c\u2019 Variances"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO AUGUST 11TH MEETING",
@@ -5687,8 +6175,7 @@
     "attorney": "Oswin E. Hadley, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "\u2018c\u2019 variances"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO AUGUST 11TH MEETING",
@@ -5702,9 +6189,7 @@
     "applicant": "627 Palisade Avenue Project LLC",
     "attorney": "Thomas Leane, Esq.",
     "proposal": "Minor Subdivision",
-    "relief_sought": [
-     "Minor Subdivision"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO AUGUST 11TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/6aae3265-90cc-45e6-b4ba-7a90f88c21a3?tab=attachments"
@@ -5717,9 +6202,7 @@
     "applicant": "LAXMI MA Academy URE, LLC",
     "attorney": "Charles Harrington, Esq.",
     "proposal": "Site Plan Amendment",
-    "relief_sought": [
-     "Site Plan Amendment"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO AUGUST 11TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/3de4ee77-b06d-4252-8223-3c3e6c1b93ce?tab=attachments"
@@ -5733,8 +6216,7 @@
     "attorney": "Charles Harrington, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018C\u2019 Variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "\u2018C\u2019 Variances"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO AUGUST 11TH MEETING",
@@ -5749,8 +6231,7 @@
     "attorney": "Eugene P. O\u2019Connell, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variance",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "\u2018c\u2019 variance"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
@@ -5764,10 +6245,7 @@
     "applicant": "Namdar Group LLC",
     "attorney": "Charles Harrington, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with variances",
-    "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "variances"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING",
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/7e311bdb-ea27-4ced-bf5c-636025a755e1?tab=attachments"
@@ -5781,8 +6259,7 @@
     "attorney": "Charles Harrington III, Esq.",
     "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "\u2018c\u2019 Variances"
+     "C Variance"
     ],
     "action": "carried",
     "action_detail": "CARRIED WITH PRESERVATION OF NOTICE TO JULY 28TH MEETING TESTIMONY TAKEN.",
@@ -5796,9 +6273,7 @@
     "applicant": "Newport Associates Development Company",
     "attorney": "Elnardo J. Webster, Esq.",
     "proposal": "One-year extension",
-    "relief_sought": [
-     "One-year extension"
-    ],
+    "relief_sought": [],
     "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/65f374f4-a9f1-4221-a38c-6b7aee428275?tab=attachments"
@@ -5811,9 +6286,7 @@
     "applicant": "Leontarakis JC LLC",
     "attorney": "Veronica Chmiel, Esq.",
     "proposal": "One-year extension",
-    "relief_sought": [
-     "One-year extension"
-    ],
+    "relief_sought": [],
     "action": "heard",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/411716bd-5d86-4132-a650-75e45592f652?tab=attachments"
@@ -5840,8 +6313,7 @@
     "attorney": "Karl P. Kemm, Esq.",
     "proposal": "Minor subdivision with \u2018c\u2019 variance",
     "relief_sought": [
-     "Minor subdivision",
-     "\u2018c\u2019 variance"
+     "C Variance"
     ],
     "action": "heard",
     "action_detail": null,
@@ -5854,11 +6326,11 @@
     "lot": "14",
     "applicant": "167-169 Newark Ave Realty LLC",
     "attorney": "Stephen Joseph, Esq.",
-    "proposal": "Preliminary and Final Major Site Plan",
+    "proposal": "New four-story mixed-use building with 15 dwelling units",
     "relief_sought": [
      "Preliminary and Final Major Site Plan"
     ],
-    "action": "heard",
+    "action": "scheduled",
     "action_detail": null,
     "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/0a28f41e-6838-4227-9b94-31ed20128873?tab=attachments"
    },
@@ -5869,14 +6341,298 @@
     "lot": "9, 10, 11",
     "applicant": "Delancey Development, LLC",
     "attorney": "Donald M., Pepe, Esq.",
-    "proposal": "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
+    "proposal": "Proposed construction of a twenty-seven (27) story mixed use building.",
     "relief_sought": [
-     "Preliminary and Final Major Site Plan",
-     "\u2018c\u2019 variances"
+     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
+     "Minimum retail depth",
+     "Minimum retail frontage"
     ],
-    "action": "heard",
+    "action": "scheduled",
     "action_detail": null,
     "energov_url": "https://data.jerseycitynj.gov/explore/assets/p20-168-for-preliminary-and-final-major-site-plan-address-417-427-hoboken-avenue/"
+   },
+   {
+    "case_number": "P2025-0032",
+    "address": "662 Communipaw Ave",
+    "block": "18406",
+    "lot": "19",
+    "applicant": "517 Bergen LLC",
+    "attorney": "Michael Higgins, Esq.",
+    "proposal": "Applicant requests a Preliminary and Final Major Site Plan with \u2018c\u2019 variances to construct a new five-story mixed-use building with five commercial units on the ground floor and 30 residential units on the upper floors.",
+    "relief_sought": [
+     "Preliminary and Final Major Site Plan with \u2018c\u2019 Variances",
+     "Height (in feet)",
+     "Rear Yard Setback"
+    ],
+    "action": "carried",
+    "action_detail": "CARRIED FROM FEBRUARY 10, 2026 MEETING NOTICE TO BE PROVIDED",
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/eaa57143-4fc6-48e1-b2d8-d37b52283c89?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0116",
+    "address": "115 Neptune Avenue",
+    "block": "29301",
+    "lot": "13 & 14",
+    "applicant": "115 Neptune Ave LLC",
+    "attorney": "Eugene O\u2019Connell, Esq.",
+    "proposal": "Minor subdivision of two existing lots measuring 42.41 x 100 (Lot 13) and 36.16 x 100 (Lot 14) to create two new lots each measuring 39.29 ft. x 100 ft.",
+    "relief_sought": [
+     "Minor Subdivision"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/04414515-6477-473d-8ae2-9c4b7644e27d?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0017",
+    "address": "115 Neptune Avenue",
+    "block": "29301",
+    "lot": "14",
+    "applicant": "115 Neptune Ave LLC",
+    "attorney": "Eugene O\u2019Connell, Esq.",
+    "proposal": "Applicant proposes to construct a New 4-Family House & Accessory Dwelling on Lot 14",
+    "relief_sought": [
+     "Minor Site Plan with \u2018c\u2019 variance",
+     "driveway"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/36da4368-b75b-4d43-a81b-ec3e15d7e243?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0018",
+    "address": "117 Neptune Avenue",
+    "block": "29301",
+    "lot": "13",
+    "applicant": "117 Neptune Ave LLC",
+    "attorney": "Eugene O\u2019Connell, Esq.",
+    "proposal": "Applicant proposes to construct a new 4-family home and accessory dwelling on lot 13",
+    "relief_sought": [
+     "Minor Site Plan with \u2018c\u2019 variance",
+     "driveway"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/8e05aa2f-bc6d-4d70-95a3-9893bfde7eaf?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0127",
+    "address": "30-32 Waverly St",
+    "block": "5802",
+    "lot": "41",
+    "applicant": "Waverly Homes LLC",
+    "attorney": "Stephen Joseph",
+    "proposal": "Applicant proposed to construct a three (3) story building with two (2) dwelling units and no off-street parking.",
+    "relief_sought": [
+     "Minor Site Plan with \u2018c\u2019 Variances",
+     "Minimum rear yard setback",
+     "Minimum front yard setback",
+     "Minimum front yard landscaping",
+     "Maximum front yard lot coverage",
+     "Design."
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/3da77d67-8ff4-4a22-9349-ae72c7ae4912"
+   },
+   {
+    "case_number": "P2025-0241",
+    "address": "676 Summit Avenue",
+    "block": "6601",
+    "lot": "36",
+    "applicant": "Sanichar, LLC",
+    "attorney": "Benjamin T.F. Wine, Esq.",
+    "proposal": "The Applicant seeks approval to subdivide the Property into two (2) lots (\u201cProposed Lot 36.01\u201d and \u201cProposed Lot 36.02,\u201d respectively).",
+    "relief_sought": [
+     "Minor Subdivision"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/4ca5b553-59b8-49b8-ad03-f790dd6d663e?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0242",
+    "address": "676 Summit Avenue",
+    "block": "6601",
+    "lot": "36",
+    "applicant": "Sanichar, LLC",
+    "attorney": "Benjamin T.F. Wine, Esq.",
+    "proposal": "Construct one (1) three- (3) family residence with an ADU on each new lot.",
+    "relief_sought": [
+     "Minor Site Plan"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/689c032c-bce1-4e18-9f55-74822fdaaddc?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0137",
+    "address": "822-826 Pavonia Avenue",
+    "block": "9404",
+    "lot": "25-27",
+    "applicant": "824 Pavonia LLC",
+    "attorney": "Stephen Joseph, Esq.",
+    "proposal": "Applicant requests a Preliminary and Final Major Site Plan with \u2018c\u2019 variances to construct a new sixty-five (65) foot, six (6) story, 35,751 sq. ft. residential building with frontage on Pavonia Avenue consisting of thirty-five (35) dwelling units.",
+    "relief_sought": [
+     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
+     "Height (in feet)",
+     "Rear Yard Setback"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/4cfc27dc-f44d-405f-bd00-5d9b2efc7330?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0184",
+    "address": "235 16th St",
+    "block": "7101",
+    "lot": "1",
+    "applicant": "Holland Gardens Developer LLC",
+    "attorney": "Jason R. Tuvel, Esq",
+    "proposal": "Applicant proposed to subdivide the existing lot into two (2) new lots and create a new right of way.",
+    "relief_sought": [
+     "Preliminary and Final Major Subdivision"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/ec0e269f-35ac-4dbb-a5af-dd44977993c5?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0185",
+    "address": "235 16th St",
+    "block": "7101",
+    "lot": "1",
+    "applicant": "Holland Gardens Developer LLC",
+    "attorney": "Jason R. Tuvel, Esq",
+    "proposal": "Applicant proposes to construct two (2) new buildings on proposed lots associated with Case No. P2025-0184.",
+    "relief_sought": [
+     "Preliminary and Final Major Site Plan",
+     "Landscape buffer",
+     "South building minimum setback",
+     "North building maximum height in stories",
+     "North building maximum height in feet",
+     "16th St maximum height in feet",
+     "Erie St maximum height in feet",
+     "Erie St maximum height in stories",
+     "Erie St step back",
+     "Curb cut length",
+     "Loading space dimension",
+     "Rooftop appurtenance setback",
+     "Lighting"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/0f012ab3-be6e-42bf-8a2b-e43a46c60934?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0172",
+    "address": "219 Freeman Ave",
+    "block": "14601",
+    "lot": "7.01",
+    "applicant": "Amjad Ali",
+    "attorney": "Stephen Joseph, Esq.",
+    "proposal": "New construction of a 3 story, 34' residential building with 4 dwelling units and 1 accessory dwelling unit.",
+    "relief_sought": [
+     "Minor Site Plan"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a813892c-0366-482a-8932-f444d0c05b0f?tab=attachments"
+   },
+   {
+    "case_number": "P2026-0023",
+    "address": "75 River Drive",
+    "block": "7302",
+    "lot": "3.19, 3.20, 3.21, 3.16 and 3.05",
+    "applicant": "NEQ 8A LLC",
+    "attorney": "Elnardo J. Webster, Esq.",
+    "proposal": "Applicant seeks administrative amendment approval for relocation of bike shed; addition of transformer shed and trees, security gate and stop sign; reduced parking; conversion of second floor retail to storage, louver, and canopy modifications.",
+    "relief_sought": [
+     "Administrative Amendment"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/f61e0905-5967-4355-9315-012c5c37e7df?tab=attachments"
+   },
+   {
+    "case_number": "P2026-0062",
+    "address": "75 River Drive (770 Washington Blvd.)",
+    "block": "7302",
+    "lot": "3.17, 3.20",
+    "applicant": "Newport Associates Development Company",
+    "attorney": "James C McCann, Esq.",
+    "proposal": "The Applicant is now respectfully requesting a three (3) year extension of the Approval commencing on June 9, 2026 and ending on June 8, 2029.",
+    "relief_sought": [
+     "Interim Use Site Plan Extension"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/a7edacea-eb37-434c-aa46-65a36e97e312?tab=attachments"
+   },
+   {
+    "case_number": "P2024-0008",
+    "address": "33 Division Street",
+    "block": "9801",
+    "lot": "7, 11",
+    "applicant": "33-39 Division Street, LLC",
+    "attorney": "Thomas P. Leane, Esq.",
+    "proposal": "Applicant requests site plan approval to clear 29-39 Division Street and construct a new eight (8) story residential building containing 115 dwelling units and 86 parking spaces.",
+    "relief_sought": [
+     "Preliminary and Final Major Site Plan with \u2018c\u2019 variances",
+     "Height in feet",
+     "Setbacks above the 6th story",
+     "Curb cut width",
+     "Design waiver for proposed exterior design."
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/46b2cc55-d620-4b7b-b883-0cf0f1b7e978"
+   },
+   {
+    "case_number": "P2026-0049",
+    "address": "206 Olean Avenue",
+    "block": "14704",
+    "lot": "34.01",
+    "applicant": "206 Olean Ave LLC",
+    "attorney": "Ben Wine, Esq.",
+    "proposal": "The purpose of this application demolition the existing structure(s) and construct a new 3-story, 4-unit structure as well as a 1-unit ADU in the rear of the property.",
+    "relief_sought": [
+     "Minor Site Plan with \u2018c\u2019 variance",
+     "Maximum front yard coverage"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/42c305b2-bfa7-41e7-a5a2-c732796957dd?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0270",
+    "address": "35 Wegman Parkway",
+    "block": "24103",
+    "lot": "20",
+    "applicant": "35 Wegman Investments LLC",
+    "attorney": "Eugene O\u2019Connell, Esq.",
+    "proposal": "Rehabilitation of existing 2-family residence to a 4-unit residential building, by adding one level over the existing structure and adding one triplex unit to the left of the structure.",
+    "relief_sought": [
+     "Preliminary and Final Major Site Plan"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/2e2c89f3-ee9b-47bc-ae66-ead3c90d9131?tab=attachments"
+   },
+   {
+    "case_number": "P2025-0169",
+    "address": "506 Summit Ave",
+    "block": "10803/9604/9605",
+    "lot": "27.01/11, 12, 13/ 2.01, 3, 4",
+    "applicant": "SP 500 Summit-Dev Co LLC",
+    "attorney": "Gerrard Pizzillo, Esq.",
+    "proposal": "The Applicant is seeking Preliminary Site Plan Approval to construct a 42 story,440' residential structure containing 696 residential dwelling units, 47 parking spaces, creation of Summit House public plaza area, creation of paved pedestrian walkway, sidewalk, streetscape and other site improvements.",
+    "relief_sought": [
+     "Preliminary Major Site Plan"
+    ],
+    "action": "scheduled",
+    "action_detail": null,
+    "energov_url": "https://jerseycitynj-energovpub.tylerhost.net/apps/selfservice#/plan/fbbe7742-5cd8-466c-8115-2cf85083c4fe?tab=attachments"
    }
   ]
  },
@@ -6125,7 +6881,9 @@
     "applicant": "201 Newark Ave Property, LLC",
     "attorney": "Charles J. Harrington, III, Esq",
     "proposal": "Amendment to Z20-043 to eliminate permanent elevated outdoor seating along Jersey Avenue",
-    "relief_sought": [],
+    "relief_sought": [
+     "c variance - outdoor seating"
+    ],
     "action": "carried",
     "action_detail": "CARRIED TO MAY 7TH 2026 MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": null
@@ -6293,9 +7051,7 @@
     "applicant": "201 Newark Ave Property, LLC",
     "attorney": "Charles J. Harrington, III, Esq",
     "proposal": "Amendment to Z20-043 for an option to eliminate permanent elevated outdoor seating along Jersey Avenue",
-    "relief_sought": [
-     "amendment to prior approval"
-    ],
+    "relief_sought": [],
     "action": "carried",
     "action_detail": "CARRIED TO THE JULY 9TH 2026 MEETING WITH PRESERVATION OF NOTICE",
     "energov_url": null
@@ -6326,9 +7082,9 @@
     "lot": "4",
     "applicant": "Nicolas Gualteros",
     "attorney": "Veronica Chmiel, Esq.",
-    "proposal": "'c\u2019 Variance for the proposed installation of a wall-mounted sign for a private tattoo studio, Highrise Ink",
+    "proposal": "'c\u2019 Variance for wall-mounted sign for a private tattoo studio",
     "relief_sought": [
-     "c variance - sign area"
+     "c variance - Sign Area \u2013 2nd to 5th Floor Sign"
     ],
     "action": "scheduled",
     "action_detail": null,
@@ -6415,7 +7171,7 @@
     "relief_sought": [
      "d variance - height (feet and stories)"
     ],
-    "action": "heard",
+    "action": "scheduled",
     "action_detail": null,
     "energov_url": null
    }
