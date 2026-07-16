@@ -1,0 +1,16 @@
+flowchart TD
+    A[Neighbor or professional hears about a nearby project] --> B{"Which board?<br/>Planning / Zoning / HPC?"}
+    B -->|guesses| C[Open JC open-data portal]
+    C --> D[Find the right board dataset]
+    D --> E[Locate the relevant meeting]
+    E --> F[Download agenda PDF attachment]
+    F --> G["Read legal/process language<br/>carried / adjourned / continued"]
+    G --> H{Answer found?}
+    H -->|"No — wrong board or case<br/>carried to another meeting"| B
+    H -->|Partial| I["Repeat across multiple<br/>meetings and PDFs"]
+    I --> G
+    H -->|Yes| J[Piece together case status by hand]
+
+    style B fill:#ffd7d7,stroke:#c0392b
+    style G fill:#ffd7d7,stroke:#c0392b
+    style I fill:#ffd7d7,stroke:#c0392b

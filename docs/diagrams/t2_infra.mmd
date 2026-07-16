@@ -1,0 +1,24 @@
+flowchart LR
+    subgraph Client
+      U[User browser<br/>phone or laptop]
+    end
+    subgraph Vercel
+      FE[Next.js chat UI]
+    end
+    subgraph EC2
+      LG[LangGraph Server<br/>langgraph up]
+      AG[create_agent<br/>gpt-4o-mini via gateway]
+    end
+    subgraph Data
+      Q[(Qdrant Cloud<br/>jc_agendas_2026)]
+    end
+    subgraph External
+      CO[Cohere rerank-v3.5]
+      TV[Tavily search]
+      LS[LangSmith tracing]
+    end
+    U --> FE --> LG --> AG
+    AG -->|search_agendas| Q
+    AG -->|rerank| CO
+    AG -->|tavily_search| TV
+    AG -.traces.-> LS

@@ -1,0 +1,12 @@
+flowchart TD
+    IN[User question] --> R{"Agent reasoning:<br/>in-scope JC development?"}
+    R -->|Yes| SA[search_agendas<br/>hybrid retrieve + rerank]
+    SA --> RR["Ensemble dense+BM25<br/>then Cohere rerank top 4"]
+    RR --> SYN[Synthesize grounded answer]
+    SYN --> CHK{"Answer grounded<br/>in tool results?"}
+    CHK -->|No, still JC-related| TV[tavily_search<br/>live external context]
+    TV --> SYN
+    CHK -->|Yes| OUT["Cited Markdown answer<br/>Source: PDF · Case: number"]
+    R -->|Off-topic| DEC[Decline politely]
+    MEM[(Conversation memory<br/>checkpointer)] -.-> R
+    SYN -.-> MEM
